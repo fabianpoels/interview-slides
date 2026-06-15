@@ -19,11 +19,13 @@ mdc: true
 
 <br />
 <div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
-  <img src="./images/drill.jpg" style="height: 200px;" />
+  <img src="./images/drill.jpg" style="height: 150px;" />
   <span style="font-size: 2rem;">→</span>
-  <img src="./images/drill_scanner.jpg" style="height: 200px;" />
+  <img src="./images/drill_scanner.jpg" style="height: 150px;" />
   <span style="font-size: 2rem;">→</span>
-  <img src="./images/3dmodel.png" style="height: 200px;" />
+  <img src="./images/gpus.jpg" style="height: 150px;" />
+  <span style="font-size: 2rem;">→</span>
+  <img src="./images/3dmodel.png" style="height: 150px;" />
 </div>
 
 ---
@@ -102,3 +104,5 @@ Differently?
 # Part 2: Design proposal
 
 ---
+
+##
