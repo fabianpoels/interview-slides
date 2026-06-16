@@ -98,11 +98,3 @@ Hardest challenge: e2e testing
 Outcome
 Differently?
 -->
-
----
-
-# Part 2: Design proposal
-
----
-
-##
